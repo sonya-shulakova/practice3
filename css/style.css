@@ -1,0 +1,98 @@
+
+.header-top {
+    display: flex;
+    justify-content: space-around;
+}
+.header-logo {
+    width: 15%;
+}
+.header-logo img {
+    width: 100%;
+    height: auto;
+    opacity: 0.5;
+}
+.header-text {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.header-text div {
+    color: black;
+    text-shadow: 3px 3px 5px violet; 
+    transform: rotate(-8deg);
+    font-size: 3rem;
+    font-family: Airport;
+}
+.line {
+    display: flex;
+}
+.line-nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.line-nav ul li {
+    display: block;
+    border: solid 3px #b24801;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    padding: 5px;
+    text-align: center;
+    background: linear-gradient(to right, #d35400, #f39c12, #d35400);
+    box-shadow: 3px 3px 6px rgba(0,0,0,0.5); 
+    font-family: Kankin;
+}
+.line-content {
+    margin: 0 20px;
+    flex: 1;
+    background: #fcebcf;
+    border: 2px solid darkorange;
+    border-radius: 10px;
+    box-shadow: 5px 5px 8px black;
+    padding-left: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.page{
+    background: linear-gradient(to right, #f8ebcc,#efb04a);
+}
+@media screen and (max-width: 480px) 
+{
+    .line{
+        display: block;
+    }
+    .header-logo{
+        display: none;
+    }
+    .header-text{
+        font-size: 40px;
+        margin: 10px;
+    }
+    .header-text div {
+    color: black;
+    text-shadow: 3px 3px 5px violet; 
+    transform: rotate(0deg);
+    font-size: 2rem;
+    font-family: Airport;
+}
+    .line-content{
+        width: 90%;
+    }
+    .sign{
+        font-size: 18px;
+    }
+}
+@font-face {
+    font-family: Airport;
+    src: url('/font/Airport.ttf');
+    }
+    @font-face {
+        font-family: Steamy;
+        src: url('/font/7Hi3uc7D.otf');
+    }
+    @font-face {
+        font-family: Kankin;
+        src: url('/font/OKScU8ig.ttf');
+    }
